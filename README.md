@@ -1,5 +1,7 @@
 # Miscellaneous Dotfiles
 
+<img src="docs/images/icon.svg" alt="" width="96">
+
 * [Summary](#summary)
 * [Installation](#installation)
     - [Homebrew](#homebrew)
